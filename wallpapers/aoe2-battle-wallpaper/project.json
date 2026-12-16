@@ -1,0 +1,104 @@
+{
+  "title": "AoE2 Battle Wallpaper",
+  "description": "AoE2 Infinite Random Brawl Wallpaper",
+  "type": "web",
+  "file": "index.html",
+  "preview": "preview.jpg",
+  "general": {
+    "properties": {
+      "language": {
+        "text": "遊戲資料語言",
+        "type": "combo",
+        "value": "auto",
+        "options": [
+          { "label": "自動偵測", "value": "auto" },
+          { "label": "Português (Brasil)", "value": "br" },
+          { "label": "Deutsch", "value": "de" },
+          { "label": "English", "value": "en" },
+          { "label": "Español", "value": "es" },
+          { "label": "Français", "value": "fr" },
+          { "label": "हिन्दी", "value": "hi" },
+          { "label": "Italiano", "value": "it" },
+          { "label": "日本語", "value": "jp" },
+          { "label": "한국어", "value": "ko" },
+          { "label": "Bahasa Melayu", "value": "ms" },
+          { "label": "Español (México)", "value": "mx" },
+          { "label": "Polski", "value": "pl" },
+          { "label": "Русский", "value": "ru" },
+          { "label": "Türkçe", "value": "tr" },
+          { "label": "繁體中文", "value": "tw" },
+          { "label": "Tiếng Việt", "value": "vi" },
+          { "label": "简体中文", "value": "zh" }
+        ]
+      },
+      "res_min": {
+        "text": "最低資源預算 (肉木金)",
+        "type": "slider",
+        "value": 1200,
+        "min": 500,
+        "max": 6000,
+        "step": 100
+      },
+      "res_max": {
+        "text": "最高資源預算 (肉木金)",
+        "type": "slider",
+        "value": 2400,
+        "min": 800,
+        "max": 8000,
+        "step": 100
+      },
+      "age_min": {
+        "text": "最早時代限制",
+        "type": "combo",
+        "value": "0",
+        "options": [
+          { "label": "黑暗時代", "value": "0" },
+          { "label": "封建時代 (前期)", "value": "1" },
+          { "label": "封建時代 (後期)", "value": "2" },
+          { "label": "城堡時代 (前期)", "value": "3" },
+          { "label": "城堡時代 (後期)", "value": "4" },
+          { "label": "帝王時代 (前期)", "value": "5" },
+          { "label": "帝王時代 (後期)", "value": "6" }
+        ]
+      },
+      "age_max": {
+        "text": "最晚時代限制",
+        "type": "combo",
+        "value": "6",
+        "options": [
+          { "label": "黑暗時代", "value": "0" },
+          { "label": "封建時代 (前期)", "value": "1" },
+          { "label": "封建時代 (後期)", "value": "2" },
+          { "label": "城堡時代 (前期)", "value": "3" },
+          { "label": "城堡時代 (後期)", "value": "4" },
+          { "label": "帝王時代 (前期)", "value": "5" },
+          { "label": "帝王時代 (後期)", "value": "6" }
+        ]
+      },
+      "unit_types_min": {
+        "text": "最少兵種種類數",
+        "type": "slider",
+        "value": 2,
+        "min": 1,
+        "max": 5,
+        "step": 1
+      },
+      "unit_types_max": {
+        "text": "最多兵種種類數",
+        "type": "slider",
+        "value": 3,
+        "min": 1,
+        "max": 6,
+        "step": 1
+      },
+      "uu_weight_mult": {
+        "text": "城堡特殊單位出現機率加成（最高必定出現）",
+        "type": "slider",
+        "value": 2.0,
+        "min": 1.0,
+        "max": 5.0,
+        "step": 0.5
+      }
+    }
+  }
+}
