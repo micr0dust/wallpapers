@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="referrer" content="no-referrer">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>AoE2 Battle Wallpaper</title>
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon" onerror="this.onerror=null;this.href='https://aoe2-battle-wallpaper.microdust.workers.dev/img/favicon.ico'">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body, html {
+            width: 100%; height: 100%;
+            overflow: hidden;
+            background: #263319;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Microsoft JhengHei", sans-serif;
+            font-size: clamp(12px, 1.2vmin, 16px);
+        }
+        canvas {
+            display: block;
+            width: 100vw;
+            height: 100vh;
+        }
+        #status {
+            position: absolute;
+            bottom: clamp(4.5rem, 8vh, 6rem);
+            right: clamp(1rem, 2.5vw, 2.5rem);
+            max-width: calc(100vw - 2rem);
+            color: #ffffff;
+            font-size: 1rem;
+            text-shadow: 0.1rem 0.1rem 0.25rem rgba(0, 0, 0, 0.95);
+            pointer-events: none;
+            line-height: 1.6;
+            text-align: right;
+            z-index: 10;
+        }
+        #status .match-age {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            white-space: nowrap;
+        }
+        #status .match-age img {
+            width: 2.2rem;
+            height: 2.2rem;
+            object-fit: contain;
+            margin-right: 0.4rem;
+        }
+        #status .team-line {
+            white-space: nowrap;
+            font-size: clamp(0.68rem, 1.1vw, 1rem);
+        }
+        #status .resource-cost {
+            font-size: 0.85em;
+            opacity: 0.8;
+        }
+        #credits {
+            position: absolute;
+            bottom: clamp(0.5rem, 1.5vh, 1rem);
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(90vw, 64rem);
+            color: rgba(255, 255, 255, 0.82);
+            font-size: clamp(0.58rem, 0.75vw, 0.75rem);
+            line-height: 1.5;
+            text-align: center;
+            text-shadow: 0.1rem 0.1rem 0.25rem rgba(0, 0, 0, 0.95);
+            pointer-events: auto;
+            z-index: 10;
+        }
+        #credits a {
+            color: inherit;
+        }
+    </style>
+</head>
+<body>
+    <div id="status">loading...</div>
+    <canvas id="arena"></canvas>
+    <footer id="credits">
+        Age of Empires II © Microsoft Corporation.<br>
+        本作品依 Microsoft《<a href="https://www.xbox.com/en-us/developers/rules" target="_blank" rel="noopener noreferrer">Game Content Usage Rules</a>》製作並使用《Age of Empires II》素材，與 Microsoft 無關，亦未獲其背書。<br>
+        感謝 <a href="https://aoe2techtree.net/" target="_blank" rel="noopener noreferrer">aoe2techtree.net</a> 開源並蒐集遊戲數據，以及 <a href="https://aoebuddy.com/" target="_blank" rel="noopener noreferrer">aoebuddy.com</a> 提供靈感。
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
